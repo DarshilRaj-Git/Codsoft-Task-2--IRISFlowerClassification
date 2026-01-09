@@ -1,100 +1,135 @@
-# Iris Flower Classification
+🌸 IRIS Flower Classification
 
-This project implements a machine learning classification model to identify the species of Iris flowers based on their sepal and petal measurements.
+CodSoft Internship – Task 2
 
-## 🎯 Objective
+📌 Project Overview
 
-Develop a machine learning model that classifies Iris flowers into their respective species:
-- Setosa
-- Versicolor
-- Virginica
+The Iris Flower Classification project is a machine learning classification task that predicts the species of an iris flower based on its physical measurements.
+The dataset contains three species:
 
-Using supervised learning techniques on labeled data and evaluating the model's performance using appropriate metrics.
+Setosa
 
-## 📂 Project Structure
+Versicolor
 
-```
+Virginica
+
+Using sepal and petal measurements, a machine learning model is trained to accurately classify the flower species.
+
+This project is part of CodSoft Data Science Internship – Task 2.
+
+🎯 Objective
+
+To build a machine learning model that:
+
+Learns from iris flower measurements
+
+Classifies flowers into their correct species
+
+Demonstrates the complete ML workflow from data loading to prediction
+
+📂 Dataset
+
+Dataset used: Iris Dataset
+
+Features:
+
+Sepal Length
+
+Sepal Width
+
+Petal Length
+
+Petal Width
+
+Target:
+
+Species
+
+📁 Dataset file location:
+
+data/iris_cleaned.csv
+
+
+(Dataset can be replaced or updated if needed)
+
+🛠️ Technologies Used
+
+Python
+
+Pandas
+
+NumPy
+
+Matplotlib
+
+Seaborn
+
+Scikit-learn
+
+Jupyter Notebook
+
+📁 Project Structure
 IRIS Flower Classification/
 │
 ├── data/
-│   ├── iris.csv          # Original dataset
-│   └── iris_cleaned.csv  # Cleaned dataset
+│   ├── iris.csv
+│   └── iris_cleaned.csv
+│
 ├── models/
-│   ├── best_iris_classifier.pkl  # Trained model
-│   └── scaler.pkl               # Feature scaler
-├── iris_classification_pipeline.py  # Main pipeline implementation
-├── iris_classification_notebook.ipynb  # Jupyter notebook with analysis
-├── demo_prediction.py  # Demo script for making predictions
-└── README.md
-```
+│   └── trained_model.pkl
+│
+├── iris_classification_notebook.ipynb
+├── iris_classification_pipeline.py
+├── demo_prediction.py
+├── README.md
+└── .gitignore
 
-## 🧠 Technologies Used
+📊 Workflow
 
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib / Seaborn (for visualization)
-- Jupyter Notebook
+Load and explore the dataset
 
-## 📊 Dataset
+Perform data cleaning and preprocessing
 
-The dataset contains sepal and petal measurements of Iris flowers:
-- Sepal length (cm)
-- Sepal width (cm)
-- Petal length (cm)
-- Petal width (cm)
+Visualize feature relationships
 
-It is a standard dataset widely used for introductory classification tasks.
+Train a classification model
 
-## ⚙️ How to Run
+Evaluate model performance
 
-### Prerequisites
+Make predictions using new input data
 
-Install the required packages:
+▶️ How to Run the Project
+1️⃣ Install Dependencies
+pip install pandas numpy matplotlib seaborn scikit-learn
 
-```bash
-pip install pandas numpy scikit-learn matplotlib seaborn jupyter joblib
-```
+2️⃣ Run Jupyter Notebook
+jupyter notebook
 
-### Running the Analysis
 
-1. **Run the main pipeline:**
-   ```bash
-   python iris_classification_pipeline.py
-   ```
+Open:
 
-2. **Open the Jupyter notebook for detailed analysis:**
-   ```bash
-   jupyter notebook iris_classification_notebook.ipynb
-   ```
+iris_classification_notebook.ipynb
 
-3. **Try the demo prediction:**
-   ```bash
-   python demo_prediction.py
-   ```
+3️⃣ Run Prediction Script
+python demo_prediction.py
 
-## 🏆 Model Performance
+✅ Output
 
-The project evaluates multiple classification algorithms:
-- Logistic Regression
-- K-Nearest Neighbors (Best performing)
-- Decision Tree
-- Support Vector Machine
-- Random Forest
+Displays dataset insights
 
-The K-Nearest Neighbors model achieved the highest accuracy of 100% on the test set.
+Shows visualizations
 
-## 📈 Key Features
+Predicts iris flower species based on input values
 
-- Complete ML pipeline from data loading to model deployment
-- Comprehensive data exploration and visualization
-- Multiple model comparison and evaluation
-- Proper train/test split with stratification
-- Feature scaling for improved performance
-- Model persistence for future predictions
-- Interactive demo for trying new predictions
+📌 Internship Task
 
-## 🎯 Expected Outcome
+Organization: CodSoft
+Domain: Data Science
+Task: Iris Flower Classification (Task 2)
+
+👤 Author
+
+Darshil Raj
+GitHub: DarshilRaj-Git
 
 A trained ML model capable of predicting the species of an Iris flower with high accuracy, clear evaluation metrics showing model performance, and a structured and well-documented machine learning pipeline.
